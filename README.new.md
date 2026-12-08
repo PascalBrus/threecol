@@ -1,8 +1,32 @@
+<div align="center">
+
 # threecol
 
-A tiling layout for Hyprland that gives every workspace a fixed shape: **Master** in the middle, a **Zone** on each side. It's built for ultrawide monitors. Each side can hold one window, a few, any number, or nothing at all, set per workspace and per monitor: three columns on the ultrawide, two on the laptop.
-
 ![threecol: windows filling the Left, Master and Stack zones, Holes, mouse and keyboard resize, drag-and-drop, then workspaces with two Left Rows, a mirrored shape, two columns and one column](docs/threecol.gif)
+
+**A tiling layout for Hyprland: a fixed shape per workspace and per monitor.**
+
+<!-- Menu option (a): badge buttons -->
+
+[![Shape](https://img.shields.io/badge/Shape-89b4fa?style=for-the-badge)](#the-shape)
+[![Filling](https://img.shields.io/badge/Filling-89b4fa?style=for-the-badge)](#how-windows-fill-it)
+[![Resizing](https://img.shields.io/badge/Resizing-89b4fa?style=for-the-badge)](#resizing)
+[![Shapes](https://img.shields.io/badge/Shapes-89b4fa?style=for-the-badge)](#shapes)
+[![Per workspace](https://img.shields.io/badge/Per_workspace-89b4fa?style=for-the-badge)](#per-workspace-and-per-monitor)
+
+[![Install](https://img.shields.io/badge/Install-cba6f7?style=for-the-badge)](#install)
+[![Binds](https://img.shields.io/badge/Binds-cba6f7?style=for-the-badge)](#binds)
+[![Settings](https://img.shields.io/badge/Settings-cba6f7?style=for-the-badge)](#settings)
+[![Details](https://img.shields.io/badge/Details-f5c2e7?style=for-the-badge)](#details)
+[![Upkeep](https://img.shields.io/badge/Upkeep-f5c2e7?style=for-the-badge)](#keeping-it-running)
+
+<!-- Menu option (b): centred text line -->
+
+**[Shape](#the-shape) · [Filling](#how-windows-fill-it) · [Resizing](#resizing) · [Shapes](#shapes) · [Per workspace](#per-workspace-and-per-monitor) · [Install](#install) · [Binds](#binds) · [Settings](#settings) · [Details](#details) · [Upkeep](#keeping-it-running)**
+
+</div>
+
+A tiling layout for Hyprland that gives every workspace a fixed shape: **Master** in the middle, a **Zone** on each side. It's built for ultrawide monitors. Each side can hold one window, a few, any number, or nothing at all, set per workspace and per monitor: three columns on the ultrawide, two on the laptop.
 
 ## The shape
 
