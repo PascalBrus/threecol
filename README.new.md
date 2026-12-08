@@ -6,8 +6,6 @@
 
 **A tiling layout for Hyprland: a fixed shape per workspace and per monitor.**
 
-<!-- Menu option (a): badge buttons -->
-
 [![Shape](https://img.shields.io/badge/Shape-89b4fa?style=for-the-badge)](#the-shape)
 [![Filling](https://img.shields.io/badge/Filling-89b4fa?style=for-the-badge)](#how-windows-fill-it)
 [![Resizing](https://img.shields.io/badge/Resizing-89b4fa?style=for-the-badge)](#resizing)
@@ -19,10 +17,6 @@
 [![Settings](https://img.shields.io/badge/Settings-cba6f7?style=for-the-badge)](#settings)
 [![Details](https://img.shields.io/badge/Details-f5c2e7?style=for-the-badge)](#details)
 [![Upkeep](https://img.shields.io/badge/Upkeep-f5c2e7?style=for-the-badge)](#keeping-it-running)
-
-<!-- Menu option (b): centred text line -->
-
-**[Shape](#the-shape) · [Filling](#how-windows-fill-it) · [Resizing](#resizing) · [Shapes](#shapes) · [Per workspace](#per-workspace-and-per-monitor) · [Install](#install) · [Binds](#binds) · [Settings](#settings) · [Details](#details) · [Upkeep](#keeping-it-running)**
 
 </div>
 
